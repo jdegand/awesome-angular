@@ -657,6 +657,7 @@ Current Angular version: [![npm version](https://badge.fury.io/js/%40angular%2Fc
 * [fingerprint](https://dev.fingerprint.com/docs/angular) - An easy way to integrate Fingerprint into your Angular application.
 * [ngx-google-tag-manager](https://github.com/bloomscorp/ngx-google-tag-manager) - SSR-safe Google Tag Manager integration for Angular 18+.
 * [consent-analytics](https://github.com/clearideas/consent-analytics) - An MIT-licensed, privacy-focused browser analytics client with a built-in consent banner.
+* [ngx-ui-watchtower](https://github.com/AbsaOSS/ui-watchtower/tree/main/projects/ngx-ui-watchtower) - Angular telemetry adapter with DI providers and Observables, routing user-journey and BI events to AWS CloudWatch RUM and logs to a custom backend.
 
 ### Code Analysis
 
